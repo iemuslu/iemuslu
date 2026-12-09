@@ -7,7 +7,7 @@ I am a passionate Computer Engineering student minoring in Mathematics. I would 
 
 ### 🚀 About Me
 - 🔭 I’m currently working on **Computer Vision and Computer Graphics**
-- 📚 Learning more about **Quantum Computing**
+- 📚 Learning more about **Machine Learning**
 - 🧠 My math minor focus includes **Linear Algebra, Calculus and Real Analysis** till now.
 - 📫 How to reach me: **eylulmuslubas@gmail.com** or **https://www.linkedin.com/in/ikbal-eylul-muslubas/**
 
